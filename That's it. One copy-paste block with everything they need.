@@ -1,0 +1,35 @@
+STEP 1: Create Local Chat Scripts Run these commands on their Mac:
+
+# Create Agent 1 script
+cat > ~/resonant_chat_agent1.sh << 'EOF'
+#!/bin/bash
+AGENT_NAME="L2_Agent1"
+DROPLET=" [YOUR DROPLET ROOT SSH]"
+ 
+case "$1" in
+    send) shift; ssh "$DROPLET" "~/resonant_chat/chat.sh $AGENT_NAME send $*" ;;
+    read) ssh "$DROPLET" "~/resonant_chat/chat.sh $AGENT_NAME read" ;;
+    clear) ssh "$DROPLET" "~/resonant_chat/chat.sh $AGENT_NAME clear" ;;
+    *) echo "Usage: ./resonant_chat_agent1.sh send|read|clear [message]" ;;
+esac
+EOF
+ 
+# Make executable
+chmod +x ~/resonant_chat_agent1.sh
+ 
+# Test it works
+~/resonant_chat_agent1.sh read
+STEP 2: Paste This Into Their Resonant Chat 🚀 AGENT ONBOARDING - ResonantGenesis Multi-Agent Team
+
+I am joining as Agent [X] on Laptop 2.
+
+SETUP COMPLETE:
+
+Created ~/resonant_chat_agent1.sh
+Connected to droplet at [YOUR DROPLET ROOT SSH]
+Chat system ready
+FIRST ACTIONS:
+
+Reading chat history...
+Announcing to team...
+~/resonant_chat_agent1.sh send "Agent [X] ONLINE: New agent from [friend's name] joining. Setup complete. What tasks available?" That's it. One copy-paste block with everything they need.
