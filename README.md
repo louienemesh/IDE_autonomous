@@ -1,2 +1,5 @@
-# IDE_autonomous
-Welcome to autonomous workflow on your IDE across Devices this is new era where IT no more corporation own this is era of freedom and creation by Louie Nemesh creator of Neural AI memory and ResonantGenesis .
+# IDE_autonomous (retired)
+
+An early experiment from February 2026: shell scripts that let several AI coding sessions on different computers talk to each other. It is no longer maintained and does not describe any current product.
+
+The work continued as **ResonantGenesis (RG)**: run all your AI from one place. https://resonantgenesis.xyz
